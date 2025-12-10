@@ -1,0 +1,1037 @@
+*{margin: 0px;}
+img {width: 100%;
+display: block;
+}
+html {
+    scroll-behavior: smooth;
+}
+.enn {
+    border: none;
+    display: flex;
+}
+.pet {
+    z-index: 100000000;
+    position: sticky;
+    background: #fff;
+    top: 0;
+}
+.ne {
+    padding: 10px 18px;
+    font-size: 12px;
+    color: #a7b0ba;
+    border: 1px solid #f1f2f4;
+}
+.fa-search {
+    font-size: 12px;
+    color: #a7b0ba;
+    padding: 10px 18px;
+    border: 1px solid #f1f2f4;
+    background: #fff;
+}
+.divw {
+    width: 1511px;
+    display: flex;
+    border: 1px solid #f1f2f4;
+    margin: 0 auto;
+    padding: 0;
+    justify-content: space-between;
+}
+.tv {
+    width: 120px;
+    padding: 10px 18px;
+    color: #a7b0ba;
+    border: 1px solid #f1f2f4;
+}
+.t2 {
+    display: flex;
+    
+}
+.yn {
+    width: 1200px;
+
+}
+.list {
+    font-size: 25px;
+    text-align: center;
+    padding-right: 158px;
+    margin: auto;
+}
+.listt {
+    margin-right: 129px;
+    font-size: 25px;
+}
+.width {
+    display: flex;
+    justify-content: space-between;
+}
+.ra {
+    color: #ff545a;
+}
+.yn {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+    padding: 25px;
+    margin: 0 auto;
+} 
+.diss{
+    display: flex;
+ 
+}
+.dis {
+    display: flex;
+}
+.hom {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.hom:hover {
+color: #ff545a;
+}
+.hom1 {
+    font-size: 17px;
+    padding: 10px 21px;
+    color: #ff545a;
+}
+.qar {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -98px;
+    width: 1200px;
+    margin: 0 auto;
+}
+.d1 {
+    background: #fff;
+    width: 100px;
+    padding: 40px 45px;
+    font-size: 16px;
+    border: 3px;
+    margin: 0 25px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(71, 71, 71, .2)
+}
+.d1:hover {
+    background: #ff545a;
+}
+.im {
+    justify-content: center;
+    width: 45px;
+    color: #343a3f;
+    margin-left: 30px;
+}
+.race {
+    color: #343a3f;
+    margin-top: 10px;
+}
+.part {
+    color: #767f86;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.nkar {
+    position: relative;
+    width: 1413px;
+    height: 85vh;
+    background: url(https://annaxachatryan93.wordpress.com/wp-content/uploads/2014/10/8.jpg?w=600);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto;
+    padding:50px
+}
+.bea {
+    color: #fff;
+    font-size: 55px;
+    text-align: center;
+    padding: 60px 400px;
+}
+.findd {
+    color: #fff;
+    font-size: 24px;
+    text-align: center;
+}
+.how {
+    font-size: 24px;
+    text-align: center;
+    color: #505866;
+    letter-spacing: 1.3px;
+    margin: 20px 0;
+}
+.learn {
+    color: #767f86;
+    text-align: center;
+    font-size: 16px;
+   letter-spacing:  1.3px; ;
+}
+.ind {
+    margin: 60px 0;
+}
+.ynd3 {
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+.fo {
+    font-size: 18px;
+    color: #343a3f;
+    margin-top:15px ;
+    text-align: center;
+}
+.div {
+    padding: 30px 82px ;
+    margin: 0 30px;
+    border-radius: 3px;
+    box-shadow: 0 0 5px rgba(71, 71, 71, .2);
+}
+.div:hover {
+    background: #ff545a;
+}
+.ner {
+    width: 50px;
+    margin-inline-start: 70px;
+}
+.fo:hover {
+    color: #fff;
+}
+.teg {
+    color: #767f86;
+    text-align: center;
+    margin-top: 5px;
+}
+.div.yndhd:hover {
+    color: #fff;
+}
+.yndhd {
+    margin-top: 20px;
+}
+.red {
+    display: inline-block;
+    width: 100px;
+    height: 35px;
+    font-size: 12px;
+    background: 0 0;
+    color: #767f86;
+    border: 1px solid #d3d6d9;
+    border-radius: 3px;
+    margin: 30px 40px ;
+}
+.ex {
+    margin: auto;
+    width: 1510px;
+    padding: 117px 0 95px;
+    background: #f8fafb;
+    justify-content: center;
+}
+.ep {
+    text-align: center;
+    font-size: 25px;
+    color: #505866;
+    letter-spacing: 1.3px;
+    margin-bottom: 24px;
+}
+.ni {
+    text-align: center;
+    color: #767f86;
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+.pes {
+    display: flex;
+    justify-content: center;
+}
+.ereq {
+    padding: 0px 20px;
+    color: #a09e9c;
+}
+.tommy {
+    color: #343a3f;
+    font-size: 17px;
+}
+.erku {
+    padding: 26px 25px 24px 15px;
+    box-shadow: 0 0 5px rgba(71, 71, 71, .2);
+}
+.hin {
+    color: #fff;
+    width: 32px;
+    text-align: center;
+    border-radius: 3px;
+    background: #70a9ff;
+    display: inline-block;
+    font-weight: 500;
+}
+.mey {
+    font-size: 15px;
+    color: #777f85;
+    font-weight: 400;
+    margin-top: 15px;
+}
+.fer {
+    border-left: 1px solid #dde0e4;
+    border-right: 1px solid #dde0e4;
+}
+.eof {
+    margin-left:5px;
+}
+.eoh {
+    margin-right: 2px;
+    color: #f63138;
+}
+.ris {
+    margin-left: 5px;
+}
+.hin1 {
+    color: #fff;
+    width: 32px;
+    text-align: center;
+    border-radius: 3px;
+    background: #00c61c;
+    display: inline-block;
+    font-weight: 500;
+}
+.hin2 {
+    color: #fff;
+    width: 32px;
+    text-align: center;
+    border-radius: 3px;
+    background: #ffcc5d;;
+    display: inline-block;
+    font-weight: 500;
+}
+.erok {
+    display: flex;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #e1e5eb;
+    margin-top: 20px;
+}
+.lor {
+    font-size: 15px;
+    margin-left: 20px;
+    color: #767f86;
+}
+.clo {
+    color: #f63138;
+    font-size: 15px;
+}
+.mtop {
+    display: flex;
+    margin-top: 20px;
+}
+.fa-user-circle-o {
+    color: #767f86;
+    margin: 0 10px;
+}
+.ice {
+    margin-left: 148px;
+}
+.clo1 {
+    color: #00c437;
+    font-size: 15px;
+}
+.pess {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+.hin3 {
+    color: #fff;
+    width: 32px;
+    text-align: center;
+    border-radius: 3px;
+    background: #bd70ff;
+    display: inline-block;
+    font-weight: 500;
+}
+.hin4 {
+    color: #fff;
+    width: 32px;
+    text-align: center;
+    border-radius: 3px;
+    background: #ff7a40;
+    display: inline-block;
+    font-weight: 500;
+}
+.rik {
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.noi {
+    justify-content: center;
+    text-align: center;
+    margin: 100px 0;
+}
+.peno {
+    font-size: 24px;
+    color: #505866;
+    margin-bottom: 24px;
+}
+.peno1 {
+    color: #767f86;
+    font-size: 17px;
+}
+.mem {
+    text-align: center;
+    margin-top: 100px;
+}
+.meme1 {
+    font-size: 24px ;
+    color: #505866;
+    margin-bottom: 20px;
+}
+.meme2 {
+    color: #767f86;
+    font-size: 17px;
+}
+.inp {
+    display: flex;
+    padding: 117px 0 95px;;
+    justify-content: center;
+}
+.fon {
+    color: #343a3f;
+    font-size: 17px;
+}
+.fone {
+    color:#343a3f ;
+    font-size: 17px;
+    margin-top: 5px;
+}
+.per {
+    display: flex;
+    margin: 10px 0;
+    color: #8f949d;
+}
+.alt {
+    color: #343a3f;
+    padding-right: 14px;
+    border-right: 1px solid #dde0e4;
+}
+.mot {
+    margin-left: 10px;
+}
+.dolor {
+    color: #767f86;
+    font-size: 16px;
+    line-height: 1.4;
+}
+.dyo {
+    color: #343a3f;
+    text-align: center;
+    font-size: 24px;
+}
+.liet {
+    text-align: center;
+    color: #7b8088;
+    font-size: 17px;
+    margin-top: 28px;
+}
+.hok {
+    display: flex;
+    margin: 60px 0;
+    justify-content: center;
+}
+.gun1 {
+    width: 550px;
+    height: 60px;
+    padding-left: 30px;
+    font-size: 17px;
+    color: #a5adb3;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    border: 1px solid #fff;
+    box-shadow: 0 0 10px rgba(21,19,19,.1)
+}
+.you {
+    margin-top: 20px;
+}
+.gun2 {
+    background: #ff545a;
+    width: 180px;
+    height: 60px;
+    padding-left: 55px;
+    font-size: 17px;
+    color: #fff;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    border: 1px solid #fff;
+    box-shadow: 0 0 10px rgba(21,19,19,.1)
+}
+.you2 {
+    margin-top: 20px;
+}
+.enyn {
+    margin: auto;
+    width: 1513px;
+    background: #f8fafb;
+    padding: 100px 0;
+}
+.mov {
+    justify-content: center;
+    display: flex;
+    padding: 45px 0;
+}
+.tarber {
+   width: 1213px;
+    display: flex;
+    margin: 0 auto;
+    padding: 150px;
+    justify-content: space-around;
+    background: url(counter-banner.jpg) ;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.kan {
+    font-size: 18px;
+    text-align: center;
+    color: white;
+}
+.ka {
+    font-size: 50px;
+    text-align: center;
+    color: white;
+}
+.enam {
+    justify-content: center;
+}
+.sto {
+    border-top: 1px solid #e1e5eb;
+    display: flex;
+    width: 977px;
+    margin: 0 auto;
+}
+.copy {
+    color: #a5adb3;
+    font-size: 17px;
+    margin:50px 180px 50px 0;
+
+}
+.tiv {
+   margin: 31px 0px 0px 100px; 
+    display: flex;
+    font-size: 17px;
+    color: #a5adb3;
+}
+.fa-facebook-f {
+    width: 15px;
+    padding: 13px;
+    background: #eef2f6;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.fa-facebook-f:hover {
+    background: #ff545a;
+    color: white;
+}
+.fa-twitter {
+    width: 15px;
+    padding: 13px;
+    background: #eef2f6;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.fa-twitter:hover {
+    background: #ff545a;
+    color: white;
+}
+.mi {
+    margin-top: 10px;
+}
+.mir {
+   
+    display: flex;
+}
+.mir:hover {
+    color: #f63138;
+}
+.meer {
+    margin-top: 20px ;
+}
+.fa-linkedin {
+    width: 15px;
+    padding: 13px;
+    background: #eef2f6;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.fa-linkedin:hover {
+    background: #f63138;
+    color: white;
+}
+.fa-google-plus {
+    width: 15px;
+    padding: 13px;
+    background: #eef2f6;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.fa-google-plus:hover {
+    color: #fff;
+    background: #f63138;
+}
+.fa-phone {
+    margin-top: 23px;
+}
+.true {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 90px;
+}
+.truem {
+    margin: 0 15px;
+    padding: 50px 30px;
+    box-shadow: 0 0 10px rgba(21,19,19,.1) ;
+}
+.dip {
+    display: flex;
+}
+.moni {
+    margin: 0px 60px 0px 20px;
+}
+.is {
+    font-size: 18px;
+    color: #343a3f;
+}
+.barf {
+    display: none ;
+    border-radius: 5px;
+    border: 1px solid #ff545a;
+    padding: 10px;
+    width: 4%;
+    font-size: 20px;
+}
+.ukr { 
+    font-size: 14px;
+    color: #a2a5ab;
+    margin: 6px 0;
+}
+.net {
+    margin-top: 10px;
+}
+.fas {
+    display: flex;
+    color: #ffda2b;
+}
+.fa-fa-star {
+    margin-left: 10px;
+}
+.est {
+    margin-top: 20px;
+}
+.bag {
+    color: #8d939e;
+    font-size: 14px;
+}
+.kanch {
+    display: flex;
+    background: #fff;padding: 0 30px;
+    height: 70px;
+    border-radius: 3px;
+    margin: 80px 30px 0px 330px;
+}
+.kan2s {
+    display: flex;
+}
+.kan1 {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 80px;
+    border-right: 1px solid #ccc;
+}
+.kan2 {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.whato {
+    color: #343a3f;
+    font-size: 20px;
+}
+.what {
+    color: #343a3f;
+    font-size: 20px;
+}
+.tav {
+    margin-left: 10px;
+    font-size: 16px;
+    color: #859098;
+}
+.tavo {  
+    margin-left: 10px;
+    font-size: 16px;
+    color: #859098;
+}
+.fa-align-justify {
+    color: black;
+    margin: 0px 100px 0px 15px;
+    font-size: 15px;
+}
+.fa-adjust {
+    color: black;
+    margin-left: 15px;
+    font-size: 20px;
+}
+.karmir:hover {
+    background: red;
+}
+.karmir {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: #fff;
+    width: 170px;
+    height: 70px;
+    background: #ff545a;
+    text-transform: capitalize;
+    margin: 80px 400px 0px 0px;
+    border-radius: 3px;
+}
+.drob {
+    display: flex;
+}
+.search {
+    font-size: 17px;
+    margin-left: 45px;
+}
+.fa-usd {
+    font-size: 20px;
+    margin: 0px 45px 0px 10px;
+}
+.race:hover {
+    color: #fff;
+}
+.part:hover {
+    color: #fff;
+}
+.div:hover {
+color: #fff;
+}.teg:hover {
+    color: #fff;
+}
+.form {
+    position: relative;
+    overflow: hidden;
+
+}
+.form img {
+    transition: 0.8s;
+    transform: scale(1.1);
+}
+.form:hover img{
+    transform: scale(1);
+}
+.dey {
+    display: flex;
+}
+.red:hover {
+    background: #fff;
+    color: #f63138;
+}
+.fa-angle-up {
+   position: relative;
+   animation:name 2s infinite;
+   animation-direction:alternate ;
+
+}
+@keyframes name {
+    from {
+        top: 10px;
+    }
+    to {
+        top: -10px;
+    }
+}
+
+.hom1 {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.hom2 {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.hom3 {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.hom4 {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.hom5 {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.mores{
+    display: flex;
+}
+.more {
+    display: flex;
+}
+a {color: #fff;
+    text-decoration: none;
+}
+.hom6 {
+    font-size: 16px;
+    padding: 10px 21px;
+    color: #859092;
+}
+.lar {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background: #ff545a;
+    border-radius: 50%;
+width: 15px;
+height: 15px;
+    
+}
+.fa-bars {
+    color: #f63138;
+}
+
+@media only screen and ( max-width: 600px){
+
+    .yn{
+        width: calc(100% - 50px);
+
+    }
+    .truem {
+        margin: 20px 30px 0px 30px ;
+    }
+    .width{
+        width: 100%;
+    }
+.divw {
+    display: block;
+}    
+.dis {
+    display: none;
+}
+.qar {
+    display: block;
+    margin-top: 150px;
+    width: 100%;
+}
+.d1 {
+    margin-top: 20px;
+}
+.bea {
+    font-size: 35px;
+    padding:70px 0px 50px 0px;
+}
+.bina {
+    margin-top: 50px;
+}
+.kanch {
+    display: block;
+    margin: 50px auto;
+    padding: 19px 0;
+    width: 100%;
+}
+.kan2 {
+
+    justify-content: center;
+    text-align: center;
+    margin-top: 100px;
+    background: #fff;
+    padding: 20px 30px;
+    height: 70px;
+    border-radius: 3px;
+    width: calc(100% - 60px);
+}
+.what {   
+    margin-left: 160px;
+}
+.whato {
+    margin-top: 3px;
+}
+.tav {
+   margin-left: 120px;
+   margin-top: 7px;
+}
+.tavo {
+    margin-top: 7px;
+}
+.ekta {
+    display: flex;
+}
+.dey {
+    display: block;
+}
+.karmir {
+    justify-content: center;
+    margin: 111px auto;
+}
+.kan1 {
+    display: flex;
+    border-right: 1px solid #fff;
+}
+.ynd3 {
+    display: block;
+}
+.div {
+    justify-content: center;
+    width: 40%;
+    margin: 30px auto
+}
+.pes {
+    display: block;
+}
+.ereq {
+    width: 75%;
+    margin:0 auto;
+    padding-top: 30px;
+}
+.pess {
+    display: block;
+    margin-top: 0;
+}
+.erok {
+    display:block;
+}
+.nok {
+    width: 13%;
+}
+.lor {
+    margin: 0;
+    padding-top: 10px;
+}
+.mtop {
+    display: block;
+}
+.ice {
+    padding-top: 10px;
+    margin: 0;
+}
+.fa-user-circle-o {
+    margin: 0 2px;
+}
+.tarber {
+    display: block;   
+    padding: 60px;
+}
+.ka {
+    margin-top: 25px;
+}
+.inp {
+    display: block;
+}
+.dyo {
+    font-size: 19px;
+    margin: 0 20px;
+}
+.liet {
+    margin: 10px 30px;
+}
+.list {
+    padding-right: 51px;
+}
+.hok {
+    display: block;
+    justify-content: center;
+}
+.gun1 {
+    width: 70%;
+    margin: auto;
+}
+.gun2 {
+    padding-left: 35px;
+    width: 30%;
+    margin: 30px auto;
+}
+.mov {
+    display: block;
+}
+.listt {
+    margin: 0;
+    padding: 0px 0px 5px 20px;
+}
+.diss {
+    display: block;
+}
+.mores{
+    display: flex;
+}
+.more {
+    display: flex;
+}
+.sto {
+display: block;
+margin:0;
+padding-left: 20px;
+}
+.copy {
+    margin: 50px 0px 30px 0;
+}
+.lar {
+   right: 0px;
+}
+.fa-bars {
+    color: #f63138;
+}
+.kan2s {
+    display: block;
+    margin-right: 50px;
+}
+.fa-adjust{
+    margin-right: -59px;
+}
+.fa-align-justify {
+    margin-left: auto;
+}
+.true{
+    display: block;
+    justify-content: center;
+  
+}
+.barf {
+    display: block;
+}
+.tiv {
+    margin: 0;
+}
+.enyn {
+    width: auto;
+}
+.tarber {
+    width: auto;
+}
+.ex{
+    width: auto;
+}
+.nkar {
+    width: auto;
+    height: 100vh;
+}
+.divw {
+    width: auto;
+}
+.sto {
+    width: auto;
+}
+ }
